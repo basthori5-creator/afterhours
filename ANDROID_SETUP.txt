@@ -1,0 +1,29 @@
+AFTERHOURS — ANDROID SETUP NOTES
+
+This ZIP contains the actual website source files, not a ready-to-install Android app.
+It is a website project that must be built and hosted before the public can visit it.
+
+Your Supabase project has already been created:
+Project URL: https://bnnduzdhnwivupgzakte.supabase.co
+
+When configuring the project, use:
+VITE_SUPABASE_URL=https://bnnduzdhnwivupgzakte.supabase.co
+VITE_SUPABASE_ANON_KEY=your sb_publishable_ key
+
+Keep your publishable key private where practical. Never put an sb_secret_ key or
+service_role key into website/browser code. Do not send keys to ChatGPT.
+
+WHAT WORKS IN THIS SOURCE:
+- Responsive AFTERHOURS website interface.
+- Six mystery locations and story fragments.
+- Journal and Night Wall preview stored in the current browser.
+- Daily riddle and ambient sound toggle.
+- Optional Supabase email/password account sign-up and sign-in once configured.
+
+WHAT IS NOT YET COMPLETE:
+- The Night Wall does not yet publish messages to Supabase for everyone.
+- Guest and signed-in discoveries are not yet synced to the cloud.
+- Realtime messages, moderation, rate limits, reporting and production security review
+  still need implementation and testing.
+
+Do not publish it as a fully connected global community yet.
